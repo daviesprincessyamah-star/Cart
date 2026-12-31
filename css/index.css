@@ -1,0 +1,16 @@
+body{
+    background-color:blanchedalmond;
+}
+.cart{
+    width:85%;
+    height:75%;
+    margin:auto;
+    background-color:aqua;
+    display:flex;
+    
+}
+img{
+    display:block;
+    width:30%;
+    height:37.5%;
+}
